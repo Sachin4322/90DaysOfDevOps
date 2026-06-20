@@ -1,0 +1,1 @@
+AWS DevOps Support Engineer | Cloud Infrastructure | CI/CD | MongoDB | Linux | Monitoring (CloudWatch, Grafana, Kibana, New Relic ) | Production Support | FinTech Operations | MySql | SQL | Application Support |
